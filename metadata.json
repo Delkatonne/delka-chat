@@ -1,0 +1,6 @@
+{
+  "name": "Delka Chat",
+  "description": "Une application de messagerie en temps réel, sécurisée avec chiffrement de bout en bout (E2EE), salons privés, messages audio, partage d'images et de vidéos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
